@@ -21,4 +21,4 @@
 
 ## Semana 8 (Entrega final)
 
-### [Entregable final](pruebas_e2e.wiki/Entrega-semana-8-final)
+### [Entregable final](Entrega-semana-8-final)
