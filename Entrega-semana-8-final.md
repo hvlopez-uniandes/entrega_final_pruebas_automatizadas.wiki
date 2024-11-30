@@ -4,7 +4,7 @@
 
 
 ### Video
-[Enlace al Video](https://www.youtube.com/watch?v=cQxYrAzWqH0)
+[Enlace al Video](https://youtu.be/Kf5ha3nJYPo)
 
 
 
