@@ -49,3 +49,53 @@
 1. EP036 - Debería mostrar un error al intentar CREAR un miembro con un email vacío (A priori)
 1. EP037 - Debería mostrar un error al intentar CREAR un miembro con un email vacío (Pseudo-aleatorio)
 1. EP038 - Debería mostrar un error al intentar CREAR un miembro con un email vacío (Aleatorio)
+
+## Análisis de los pros/contras de las herramientas usadas
+Kraken es útil para pruebas E2E gracias a su soporte multiplataforma y facilidad para manejar escenarios con archivos CSV, aunque tiene menos comunidad y ecosistema limitado frente a Cypress. Este último destaca por su robustez, excelente documentación y herramientas integradas, aunque consume más recursos y no soporta aplicaciones móviles.
+
+Para validaciones visuales, Pixelmatch es rápido y ligero, ideal para cambios puntuales en UI, pero sensible a pequeños cambios. Resemble.js ofrece más flexibilidad y tolerancia a diferencias menores, siendo mejor para interfaces dinámicas, aunque requiere más configuración y recursos.
+
+En la generación de datos, Faker es rápido para crear datos básicos y dinámicos, mientras que Mockaroo permite generar datos estructurados en varios formatos, ideal para escenarios apriori. Sin embargo, depende de una API externa.
+
+En resumen, uso Cypress para pruebas web, Resemble.js para validaciones visuales complejas, Faker para datos simples, Mockaroo para estructuras específicas y Kraken para pruebas BDD o multiplataforma. Cada herramienta aporta según el contexto y objetivo
+
+# Limitaciones, costos adicionales al presupuesto, ventajas, y desventajas del proceso de pruebas propuesto para las 8 semanas
+### **Limitaciones**
+- **Cobertura parcial:** Algunas funcionalidades menos críticas pueden quedar fuera del alcance del plan de pruebas debido a la prioridad otorgada a las funcionalidades core.
+- **Complejidad de versiones:** Probar dos versiones (5.96 RC y 4.5) incrementa el esfuerzo necesario para garantizar estabilidad en ambas.
+- **Dependencia de herramientas:** La estrategia depende de herramientas externas como ResembleJS, Backstop y Mockaroo, lo que aumenta el riesgo en caso de fallos o incompatibilidades.
+- **Tiempo limitado:** El período de 8 semanas y la asignación de 64 horas por ingeniero pueden ser insuficientes para cubrir completamente los escenarios identificados.
+- **Capacitación del equipo:** Si algún ingeniero no está familiarizado con las herramientas, se perderá tiempo valioso en capacitación.
+- **Política BYOD:** Depender de equipos personales podría generar problemas de compatibilidad, desempeño o seguridad.
+- **Ausencia de pruebas no funcionales:** La estrategia no incluye pruebas de rendimiento, seguridad o escalabilidad, que son críticas en aplicaciones de contenido.
+
+---
+
+### **Costos Adicionales al Presupuesto**
+- **Infraestructura en la nube:** Si los entornos locales no son suficientes, se requerirán instancias EC2 u otros servicios que podrían generar gastos no previstos.
+- **Licencias de herramientas:** Aunque se utilizan herramientas gratuitas, funcionalidades avanzadas de ResembleJS, Backstop o Cypress pueden requerir suscripciones.
+- **Solución de problemas críticos:** La detección de defectos importantes podría demandar tiempo y recursos adicionales para solucionarlos.
+- **Datos adicionales:** La necesidad de más datos pseudo-aleatorios mediante Mockaroo podría requerir licencias o cuotas de uso adicionales.
+- **Soporte técnico:** Problemas técnicos con las herramientas utilizadas pueden implicar la contratación de soporte especializado.
+- **Capacitación y tiempo de aprendizaje:** Si el equipo necesita formación adicional en herramientas como Kraken o Faker, se generarán costos indirectos por pérdida de tiempo productivo.
+
+---
+
+### **Ventajas**
+- **Automatización robusta:** El 91% de las pruebas automatizadas reduce el tiempo de ejecución y aumenta la repetibilidad y fiabilidad de los resultados.
+- **Enfoque en calidad visual:** La validación de regresión visual asegura consistencia en la experiencia del usuario entre versiones.
+- **Cobertura integral de casos funcionales:** La estrategia cubre al menos el 95% de los casos identificados, reduciendo el riesgo de errores funcionales críticos.
+- **Equipo experimentado:** Los ingenieros QA senior tienen experiencia suficiente para gestionar escenarios complejos y manejar herramientas avanzadas.
+- **Optimización de recursos:** La política BYOD elimina la necesidad de inversiones en hardware adicional.
+- **Documentación completa:** El registro detallado de pruebas exploratorias y defectos detectados facilita la trazabilidad y priorización de problemas.
+- **Adaptabilidad:** Las pruebas con datos aleatorios y pseudo-aleatorios aseguran que el sistema maneje entradas diversas y extremas.
+
+---
+
+### **Desventajas**
+- **Sobrecarga del equipo:** La alta carga de trabajo en un periodo relativamente corto puede comprometer la calidad del análisis y resolución de problemas.
+- **Dependencia tecnológica:** El éxito del plan depende en gran medida del correcto funcionamiento de las herramientas seleccionadas.
+- **Falta de enfoque en pruebas no funcionales:** No se aborda el rendimiento, seguridad y otros aspectos críticos, lo que puede generar problemas en producción.
+- **Riesgo de retrasos:** La detección de defectos críticos puede retrasar las pruebas subsiguientes y afectar el cronograma.
+- **Costo de defectos no detectados:** Problemas menores o secundarios que no sean detectados podrían aumentar los costos de mantenimiento post-producción.
+- **Complejidad en la gestión de múltiples herramientas:** El uso de varias herramientas puede generar redundancias o problemas de integración entre ellas.
