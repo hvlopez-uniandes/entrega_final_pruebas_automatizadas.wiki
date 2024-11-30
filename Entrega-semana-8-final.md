@@ -1,5 +1,5 @@
 ### Estrategias de Pruebas
-[Estrategia Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/hv_lopez_uniandes_edu_co/EZBIq21XD-BFueAyQ_JWVhEBJUnWIHAgcY2BYCOviD8fbQ?e=2PxI6O)
+[Estrategia Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/hv_lopez_uniandes_edu_co/ETsDleAWrRlGu7fqPr2A3e0BBXA2pzTadzQcvO4VCv_6uw?e=VeZTlq)
 
 
 
