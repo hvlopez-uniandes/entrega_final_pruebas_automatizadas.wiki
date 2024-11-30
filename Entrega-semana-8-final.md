@@ -41,7 +41,7 @@
 1. EP028 - Debería permitir crear un post con un link de spotify (A-priori)
 1. EP029 - Debería permitir crear un post con un link de spotify (Pseudo-aleatorio)
 1. EP030 - Debería permitir crear un post con un link de spotify (Aleatorio)
-1. EP031 - Debería mostrar un error al intentar EDITAR un miembro con un email en un formato inválido (Pseudo-aleatorio)
+1. EP031 - Debería mostrar un error al intentar EDITAR un miembro con un email en un formato inválido (A priori)
 1. EP032 - Debería mostrar un error al intentar EDITAR un miembro con un email en un formato inválido (Pseudo-aleatorio)
 1. EP033 - Debería mostrar un error al intentar EDITAR un miembro con un email en un formato inválido (aleatorio)
 1. EP034 - Debería permitir CREAR exitosamente un nuevo miembro con un email y nombre válidos (Pseudo-aletorio)
